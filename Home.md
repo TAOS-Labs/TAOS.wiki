@@ -10,6 +10,8 @@ As a multi-host operating system, TAOS maintains [TAOSFS](https://github.com/pgo
 
 TAOS currently supports a limited set of device drivers. A comprehensive documentation of these drivers can be found [here](https://github.com/pgosar/TAOS/wiki/TAOS-Supported-Drivers).
 
+TAOS is currently in development, the development team is described [here](https://github.com/pgosar/TAOS/wiki/The-TAOS-Team), and the roadmap summarized [here](https://github.com/pgosar/TAOS/wiki/Roadmap). The testing infrastructure and ideology of TAOS is described in more detail in [this wiki page](https://github.com/pgosar/TAOS/wiki/Testing-TAOS).
+
 ## Basic Lexicon
 
 The following lexicon entries are formatted as follows: "full term (term shorthand): definition". While this brief lexicon provides definitions for the most important terms in this documentation, a full lexicon (including duplicates of terms specified here) can be found [here](https://github.com/pgosar/TAOS/wiki/TAOS-Lexicon).
