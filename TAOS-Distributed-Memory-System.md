@@ -1,0 +1,1 @@
+For dealing with memory blocks that are in use by multiple TAOS hosts at once, TAOS includes a 
