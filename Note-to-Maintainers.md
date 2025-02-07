@@ -1,1 +1,0 @@
-The documents within this wiki are intended to be maintained assuming the (as of yet not present) full implementation of TAOS exists, use other forms for working documentation).
