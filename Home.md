@@ -12,7 +12,7 @@ TAOS currently supports a limited set of device drivers. A comprehensive documen
 
 TAOS is currently in development, the development team is described [here](https://github.com/pgosar/TAOS/wiki/The-TAOS-Team), and the roadmap summarized [here](https://github.com/pgosar/TAOS/wiki/Roadmap). 
 
-To simulate TAOS or to run unit/integration tests, see the instructions [here](https://github.com/pgosar/TAOS/wiki/Testing-TAOS), which have instructions for both local simulation via QEMU. For information regarding loading TAOS onto physical hardware and for a description of supported hardware, see both [this page](https://github.com/pgosar/TAOS/wiki/Loading-TAOS) and the [list of TAOS drivers](https://github.com/pgosar/TAOS/wiki/TAOS-Supported-Drivers).
+To simulate TAOS or to run unit/integration tests, see the instructions [here](https://github.com/pgosar/TAOS/wiki/Running-and-Testing-TAOS), which have instructions for both local simulation via QEMU. For information regarding loading TAOS onto physical hardware and for a description of supported hardware, see both [this page](https://github.com/pgosar/TAOS/wiki/Loading-TAOS) and the [list of TAOS drivers](https://github.com/pgosar/TAOS/wiki/TAOS-Supported-Drivers).
 
 ## Basic Lexicon
 
