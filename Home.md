@@ -1,6 +1,6 @@
 # Welcome to the TAOS wiki. 
 
-This page provides overviews of other pages within this wiki, and to provide a basic lexicon for the terminology utilized within this documentation.
+This page provides overviews of other pages within this wiki, and to provide a basic lexicon for the terminology utilized within this documentation. This wiki is a work in progress as the project is in development.
 
 ## Overview
 
